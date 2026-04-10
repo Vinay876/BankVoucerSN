@@ -1,0 +1,40 @@
+<mvc:View controllerName="project1.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:f="sap.ui.layout.form">
+
+    <Page id="page" title="{i18n>title}">
+        <content>
+            <f:SimpleForm
+                id="simpleForm"
+                editable="true"
+                layout="ResponsiveGridLayout"
+                labelSpanXL="3"
+                labelSpanL="3"
+                labelSpanM="4"
+                labelSpanS="12"
+                adjustLabelSpan="false"
+                emptySpanXL="4"
+                emptySpanL="4"
+                emptySpanM="0"
+                emptySpanS="0"
+                columnsXL="1"
+                columnsL="1"
+                columnsM="1">
+
+                <Label id="_IDGenLabel1" text="Accounting Document" design="Bold"/>
+                <Input id="accDocInput" width="300px" required="true"/>
+
+                <Label id="_IDGenLabel2" text="Company Code" design="Bold"/>
+                <Input id="compCodeInput" width="300px" required="true"/>
+
+                <Label id="_IDGenLabel3" text="Fiscal Year" design="Bold"/>
+                <Input id="fiscalYearInput" width="300px" required="true"/>
+
+                  <Label id="_IDGenLabel31" text=""/>
+                <Button id="_IDGenButton" text="Print" type="Emphasized" press="onPrint" width="150px"/>
+
+            </f:SimpleForm>
+        </content>
+    </Page>
+</mvc:View>
